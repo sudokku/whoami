@@ -1,0 +1,20 @@
+{
+  "name": "sudokku",
+  "version": "0.0.1",
+  "description": "Sudokku Portfolio — 2D Pixel-Art RPG",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --config vite/config.dev.mjs",
+    "build": "tsc && vite build --config vite/config.prod.mjs",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@rollup/plugin-terser": "^0.4.4",
+    "typescript": "^5.4.5",
+    "vite": "^5.3.1"
+  },
+  "dependencies": {
+    "phaser": "3.90.0"
+  }
+}

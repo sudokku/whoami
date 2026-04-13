@@ -1,1 +1,6 @@
 .planning/
+node_modules/
+dist/
+.DS_Store
+# Large asset packs — manually placed, not committed to git
+public/assets/ninja-adventure/
